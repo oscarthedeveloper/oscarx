@@ -610,3 +610,11 @@ body{margin:0;background:#f2efdf;color:#191917;}
   }
   @media (max-width:620px) { :root {--ox-motion-panel:490ms;} }
 }
+
+/* External project — compact preview during development. */
+#ox-design .ox-external{background:rgba(160,150,125,.13);padding-block:clamp(24px,4cqw,42px);}
+#ox-design .ox-externalgrid{grid-template-columns:1fr;gap:0;}
+#ox-design .ox-externalgrid .ox-projecttext{max-width:42rem;gap:12px;}
+#ox-design .ox-externalgrid .ox-projecttext h2{font-size:clamp(30px,5cqw,46px);}
+#ox-design .ox-external .ox-chip,#ox-design .archive-section:last-child .ox-chip{background:rgba(255,130,66,.22);}
+#ox-design .archive-section:last-child{background:rgba(160,150,125,.13);}
